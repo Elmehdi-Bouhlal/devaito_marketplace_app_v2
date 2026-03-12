@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "618303651834",
+    "project_id": "devaito-96bc0",
+    "storage_bucket": "devaito-96bc0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:618303651834:android:30cda4b94ece3c13be6e43",
+        "android_client_info": {
+          "package_name": "com.devaito.app_builder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVH9WIcjC_r-8sbyycImXv9bw-GkrP9bs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
